@@ -1,0 +1,27 @@
+[
+  {
+    "team":"Arsenal",
+    "wins":1313,
+    "title_probability":0.6565
+  },
+  {
+    "team":"Man City",
+    "wins":469,
+    "title_probability":0.2345
+  },
+  {
+    "team":"Liverpool",
+    "wins":128,
+    "title_probability":0.064
+  },
+  {
+    "team":"Man United",
+    "wins":66,
+    "title_probability":0.033
+  },
+  {
+    "team":"Chelsea",
+    "wins":24,
+    "title_probability":0.012
+  }
+]
