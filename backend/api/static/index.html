@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premier League 2025/26 Predictor</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <div class="bg-glow"></div>
+    <header class="hero">
+      <h1>⚽ Premier League Title Predictor</h1>
+      <p>Live Monte Carlo title odds with offline-friendly visuals.</p>
+      <div class="actions">
+        <button id="refreshBtn">Refresh</button>
+        <span id="status">Loading…</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Title Probability Chart</h2>
+        <canvas id="chartCanvas" height="320"></canvas>
+      </section>
+
+      <section class="panel">
+        <h2>3D-Style Hype Globe</h2>
+        <canvas id="globeCanvas" height="320"></canvas>
+      </section>
+
+      <section class="panel">
+        <h2>Leaderboard</h2>
+        <div id="tableWrap"></div>
+      </section>
+    </main>
+  </body>
+</html>
